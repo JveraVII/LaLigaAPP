@@ -1,0 +1,17 @@
+--Usuarios sin admin --
+user: Pepe
+password: elpepe
+
+user: cristiano
+password: cr7
+
+
+
+--Usuarios con ADMIN --
+
+user: admin
+password: admin
+#Este es el que al iniciar por primera vez pide cambio
+
+user: juanvera
+password: JuanVera07
